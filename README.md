@@ -21,7 +21,7 @@ participation, and small hands-on projects.
   fair project: two LDRs sense the brightest direction and a servo rotates
   the panel to follow the light.
 - **[Auto Irrigation System](https://github.com/pu451-droid/auto-irrigation-system)** — soil moisture sensor
-  + relay-controlled pump that waters plants only when the soil is dry,
+  and a relay-controlled pump that waters plants only when the soil is dry,
   with hysteresis and a safety cut-off.
 - **[C Programming Basics](https://github.com/pu451-droid/c-programming-basics)** — 12 small C programs:
   Ohm's law, resistor networks, number systems, signal statistics, logic
